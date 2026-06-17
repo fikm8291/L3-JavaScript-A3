@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="en-GB">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Global Dish Showcase</title>
+  </head>
+  <body>
+    <header>
+      <div id="promo-banner">
+        FLASH SALE: ORDER INGREDIENTS NOW AND GET 20% OFF!
+      </div>
+      <h1 id="main-heading">My Favourite Dish Showcase</h1>
+    </header>
+
+    <main>
+      <section id="dish-card">
+        <h2 id="dish-title">Replace this with your Classic Dish Name</h2>
+
+        <img
+          id="dish-image"
+          src="https://img.magnific.com/premium-vector/missing-announcement-icon-symbol-announce-vector_883533-620.jpg"
+          alt=""
+        />
+
+        <p id="dish-desc">
+          Change this default text template to outline the narrative backstory,
+          origins, and delicious profiles of your choice of culinary dish.
+        </p>
+
+        <div class="stats-box">
+          <p>Base Preparation Time: <span id="prep-time">25</span> Minutes</p>
+
+          <div class="calculator-group">
+            <label for="servings-input">Number of Servings:</label>
+            <input type="number" id="servings-input" value="1" min="1" />
+          </div>
+        </div>
+
+        <div class="interactive-controls">
+          <button id="toggle-effect-btn">Toggle Card Highlight</button>
+        </div>
+      </section>
+
+      <section id="review-panel">
+        <h3>Leave a Community Review</h3>
+        <form id="review-form">
+          <div class="field-group">
+            <label for="username">Reviewer Name:</label>
+            <input
+              type="text"
+              id="username"
+              placeholder="Type your name here..."
+            />
+          </div>
+          <button type="submit" id="submit-btn">Submit Showcase Review</button>
+        </form>
+
+        <p id="error-message"></p>
+        <h4 id="welcome-message"></h4>
+      </section>
+    </main>
+  </body>
+</html>

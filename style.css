@@ -1,0 +1,126 @@
+/* Structural Base Defaults */
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    line-height: 1.6;
+    background-color: #fafaf9;
+    color: #292524;
+    padding: 40px;
+    margin: 0;
+}
+
+header {
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+#promo-banner {
+    background-color: #dc2626;
+    color: #ffffff;
+    padding: 12px;
+    font-weight: bold;
+    font-size: 14px;
+    border-radius: 4px;
+    margin-bottom: 20px;
+    /* Task 3 Prerequisite: Smooth color transition framework */
+    transition: color 0.5s ease;
+}
+
+#dish-card, #review-panel {
+    background-color: #ffffff;
+    max-width: 600px;
+    margin: 0 auto 25px auto;
+    padding: 30px;
+    border-radius: 12px;
+    border: 1px solid #e7e5e4;
+    /* Task 2 Prerequisite: Pre-written transition rule for interactive effects */
+    transition: background-color 0.4s ease, transform 0.4s ease, border-color 0.4s ease;
+}
+
+#dish-image {
+    display: block;
+    max-width: 100%;
+    height: auto;
+    max-height: 300px;
+    object-fit: cover;
+    border-radius: 8px;
+    margin: 15px auto;
+    /* Extension 2 Prerequisite: Smooth transition timeline */
+    transition: transform 0.4s ease;
+}
+
+.stats-box {
+    background-color: #f5f5f4;
+    padding: 15px 20px;
+    border-left: 5px solid #ea580c;
+    margin: 20px 0;
+}
+
+.calculator-group {
+    margin-top: 12px;
+}
+
+.calculator-group label {
+    display: inline-block;
+    margin-right: 10px;
+    font-size: 14px;
+}
+
+.calculator-group input[type="number"] {
+    width: 70px;
+    padding: 6px;
+    border-radius: 4px;
+    border: 1px solid #d6d3d1;
+    font-weight: bold;
+}
+
+.field-group {
+    margin-bottom: 15px;
+}
+
+label {
+    display: block;
+    margin-bottom: 5px;
+    font-weight: 600;
+}
+
+input[type="text"] {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #d6d3d1;
+    border-radius: 6px;
+    box-sizing: border-box;
+}
+
+button {
+    background-color: #ea580c;
+    color: #ffffff;
+    border: none;
+    padding: 12px 24px;
+    font-size: 14px;
+    font-weight: bold;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: #c2410c;
+}
+
+#error-message {
+    color: #dc2626;
+    font-weight: bold;
+    margin-top: 15px;
+}
+
+#welcome-message {
+    color: #16a34a;
+    margin-top: 15px;
+}
+
+/* Task 2: Custom Highlight Switch Class */
+#dish-card.highlight-card {
+    background-color: #fff7ed;
+    border-color: #fdba74;
+    transform: translateY(-5px);
+    box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.05);
+}
